@@ -1,6 +1,6 @@
 ---
 name: screen
-description: On demand: only after the person calls Sapientaste (/sapientaste:screen, $screen, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Fix what is on screen right now — screenshot the app running in the iOS Simulator or an Android emulator, find the code behind it, measure it against the Sapientaste rules and references, fix it and show before → after. Use when someone says fix this, this screen looks off / AI-made, what's wrong with this screen, clean this up, polish what I'm looking at, or points at the running app instead of a file.
+description: On demand — only after the person calls Sapientaste (/sapientaste:screen, $screen, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Fix what is on screen right now — screenshot the app running in the iOS Simulator or an Android emulator, find the code behind it, measure it against the Sapientaste rules and references, fix it and show before → after. Use when someone says fix this, this screen looks off / AI-made, what's wrong with this screen, clean this up, polish what I'm looking at, or points at the running app instead of a file.
 ---
 
 # Sapientaste · screen ("fix what's on screen")

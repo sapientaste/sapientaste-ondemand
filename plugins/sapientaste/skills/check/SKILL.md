@@ -1,6 +1,6 @@
 ---
 name: check
-description: On demand: only after the person calls Sapientaste (/sapientaste:check, $check, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Review an app screen before showing it or calling it done — taste rules, the first-try checks, colour system, contrast in light and dark, spacing, type scale, tap sizes, large text, states — with numbers, then fix what fails. Use before presenting, reporting or screenshotting ANY screen you built or changed, and whenever someone asks does this look right, review, critique or check this screen.
+description: On demand — only after the person calls Sapientaste (/sapientaste:check, $check, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Review an app screen before showing it or calling it done — taste rules, the first-try checks, colour system, contrast in light and dark, spacing, type scale, tap sizes, large text, states — with numbers, then fix what fails. Use before presenting, reporting or screenshotting ANY screen you built or changed, and whenever someone asks does this look right, review, critique or check this screen.
 ---
 
 # Sapientaste · check

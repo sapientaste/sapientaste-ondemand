@@ -1,6 +1,6 @@
 ---
 name: design
-description: On demand: only after the person calls Sapientaste (/sapientaste:design, $design, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Design a new app screen, flow or whole app from a plain sentence, the way a senior product designer would, from real measured apps instead of the AI default. Use for any request to design, build, create, mock up or redesign UI — onboarding, paywall, home, list, detail, settings, empty state, sheet, card, tab bar, any SwiftUI or Expo / React Native screen —.
+description: On demand — only after the person calls Sapientaste (/sapientaste:design, $design, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Design a new app screen, flow or whole app from a plain sentence, the way a senior product designer would, from real measured apps instead of the AI default. Use for any request to design, build, create, mock up or redesign UI — onboarding, paywall, home, list, detail, settings, empty state, sheet, card, tab bar, any SwiftUI or Expo / React Native screen —.
 ---
 
 # Sapientaste · design

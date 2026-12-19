@@ -1,6 +1,6 @@
 ---
 name: profile
-description: On demand: only after the person calls Sapientaste (/sapientaste:profile, $profile, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Create, show or change this project's Sapientaste design profile (.sapientaste/profile.md) — the app's category, style family, feel / motion / density dials, tokens and chosen references that every screen follows. Use when a project has no profile and design work starts, when the person says "make it calmer / more playful / less motion / denser", changes the brand or style, or asks what design rules this app follows.
+description: On demand — only after the person calls Sapientaste (/sapientaste:profile, $profile, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Create, show or change this project's Sapientaste design profile (.sapientaste/profile.md) — the app's category, style family, feel / motion / density dials, tokens and chosen references that every screen follows. Use when a project has no profile and design work starts, when the person says "make it calmer / more playful / less motion / denser", changes the brand or style, or asks what design rules this app follows.
 ---
 
 # Sapientaste · profile

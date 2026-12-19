@@ -1,6 +1,6 @@
 ---
 name: setup
-description: On demand: only after the person calls Sapientaste (/sapientaste:setup, $setup, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Connect or repair Sapientaste — run when the sapientaste MCP tools (find_by_category, get_rules…) are missing or answer Unauthorized, when the person needs to sign in again, or wants to update Sapientaste. Also holds the list of tools (Xcode, simulator, Bold Text, tracing tools, a browser) to offer ONLY after the first design is shown, each with its exact reason.
+description: On demand — only after the person calls Sapientaste (/sapientaste:setup, $setup, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Connect or repair Sapientaste — run when the sapientaste MCP tools (find_by_category, get_rules…) are missing or answer Unauthorized, when the person needs to sign in again, or wants to update Sapientaste. Also holds the list of tools (Xcode, simulator, Bold Text, tracing tools, a browser) to offer ONLY after the first design is shown, each with its exact reason.
 ---
 
 # Sapientaste · setup
