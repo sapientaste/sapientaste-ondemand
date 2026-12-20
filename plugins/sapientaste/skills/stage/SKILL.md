@@ -1,6 +1,6 @@
 ---
 name: stage
-description: On demand — only after the person calls Sapientaste (/sapientaste:stage, $stage, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Time a group of things that move together so it reads as one move — a screen or sheet arriving with its content, onboarding steps, a list loading, a card leaving while its neighbours close up, a view swapping, a success moment with accents. Decides the one hero, who follows, who only fades and who stays still; picks the gaps from Sapientaste's measured clip library; writes the timeline before code; tests re-triggering. Use whenever 2+ elements animate on one event, when items "come in one after another", or when an entrance feels slow, busy or mechanical.
+description: On demand — only after the person calls Sapientaste (/sapientaste:stage, $stage, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Time a group of things that move together so it reads as one move — a screen or sheet arriving with its content, onboarding steps, a list loading, a card leaving while its neighbours close up, a view swapping, a success moment with accents. Decides the one hero, who follows, who only fades and who stays still; picks the gaps from Sapientaste's measured clip library; writes the timeline before code; tests re-triggering. Helps when 2+ elements animate on one event, when items "come in one after another", or when an entrance feels slow, busy or mechanical.
 ---
 
 # Sapientaste · stage

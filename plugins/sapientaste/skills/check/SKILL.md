@@ -1,6 +1,6 @@
 ---
 name: check
-description: On demand — only after the person calls Sapientaste (/sapientaste:check, $check, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Review an app screen before showing it or calling it done — taste rules, the first-try checks, colour system, contrast in light and dark, spacing, type scale, tap sizes, large text, states — with numbers, then fix what fails. Use before presenting, reporting or screenshotting ANY screen you built or changed, and whenever someone asks does this look right, review, critique or check this screen.
+description: On demand — only after the person calls Sapientaste (/sapientaste:check, $check, another Sapientaste command, or by name) or another Sapientaste skill sends you here; never on your own. Review an app screen before showing it or calling it done — taste rules, the first-try checks, colour system, contrast in light and dark, spacing, type scale, tap sizes, large text, states — with numbers, then fix what fails. Helps before presenting, reporting or screenshotting a screen built or changed with Sapientaste, and when someone asks does this look right, review, critique or check this screen. Covers paywall, checkout, onboarding, setup, quota, credits, limit, offline, failed payment, restore, empty list, loading, progress, quantity, tip and top-up screens too (get_craft states-and-flows: UX only, never layout).
 ---
 
 # Sapientaste · check
@@ -44,8 +44,8 @@ Nothing is "fine" without a number. A check you could not run is reported as "no
    renders about 30 % heavier.)
 3. IF an image script says numpy or Pillow is missing → before the first design is shown, do NOT ask: skip that one
    script, mark its rows "not measured (needs setup)", and run the rest. After the first design is shown, offer it in
-   ONE line with the reason (`sapientaste:setup` §"After the first design"); on yes run `sh $S/setup-visuals.sh
-   --install`. The scripts switch to `~/.sapientaste/venv` by themselves afterwards.
+   ONE line with the reason (`sapientaste:setup` §"After the first design"); on yes give them the commands
+   `sh $S/setup-visuals.sh --commands` prints. The scripts switch to `~/.sapientaste/venv` by themselves afterwards.
 4. IF the app cannot run here (no Xcode, no simulator) → do NOT ask for installs before the first design is shown:
    check from the code and token values (`sh $S/contrast.sh` on every text / background pair), mark capture-only rows
    "not measured (needs a simulator)", and offer the simulator after the design is shown.
