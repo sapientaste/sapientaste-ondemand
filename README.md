@@ -27,8 +27,9 @@ codex mcp add sapientaste --url "https://sapientaste.com/mcp?mode=on-demand"
 ```
 Your browser opens to sign in. Then quit Codex and open it again. There are no hooks to trust.
 
-Grok Build (Cursor) imports Claude Code plugins: install it in Claude Code first, then turn on "Third-Party Plugins, Skills,
-and Configurations" in Grok Build's settings.
+Grok Build (Cursor), in the app: Customize › Plugins › Add Marketplace › Import GitHub Repo, paste
+`https://github.com/sapientaste/sapientaste-ondemand` and add Sapientaste, then sign in to it in Customize › MCPs. In the terminal:
+`grok plugin marketplace add sapientaste/sapientaste-ondemand`, `grok plugin install sapientaste --trust`, `grok mcp login sapientaste`.
 
 Switching from the normal version: uninstall it first (`claude plugin uninstall sapientaste@sapientaste`,
 `codex plugin remove sapientaste@sapientaste`, then `codex mcp remove sapientaste` before the add above), so only one copy is active.
